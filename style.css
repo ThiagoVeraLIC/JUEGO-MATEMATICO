@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(45deg, #141e30, #243b55);
+  color: white;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+#inicio button {
+  margin: 10px;
+  padding: 15px 25px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #00ffcc;
+}
+
+#game {
+  margin-top: 20px;
+}
+
+#pregunta {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* BOTONES GRANDES */
+#opciones button {
+  display: block;
+  margin: 15px auto;
+  padding: 20px;
+  width: 200px;
+  font-size: 25px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background: #ff4b5c; /* rojo bonito */
+  color: white;
+  transition: 0.3s;
+}
+
+#opciones button:hover {
+  background: #ff1e3c;
+  transform: scale(1.1);
+}

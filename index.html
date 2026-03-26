@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego Matemático</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🧠 Juego Matemático</h1>
+
+  <!-- Pantalla inicio -->
+  <div id="inicio">
+    <button onclick="iniciarJuego('facil')">Fácil</button>
+    <button onclick="iniciarJuego('medio')">Medio</button>
+    <button onclick="iniciarJuego('dificil')">Difícil</button>
+  </div>
+
+  <!-- Juego -->
+  <div id="game" style="display:none;">
+    <p id="pregunta"></p>
+
+    <div id="opciones"></div>
+
+    <p id="resultado"></p>
+    <p>Puntos: <span id="puntos">0</span></p>
+    <p>Tiempo: <span id="tiempo">30</span></p>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
